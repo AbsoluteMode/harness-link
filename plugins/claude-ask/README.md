@@ -2,7 +2,7 @@
 
 A personal Codex plugin that exposes locally authenticated Claude Code models as persistent asynchronous MCP jobs.
 
-`claude-opus-5` with `high` effort is the default, preserving the existing personal installation. Model aliases and full model IDs such as `claude-sonnet-5-5` are accepted. Each job can select `low`, `medium`, `high`, `xhigh`, or `max` effort, set a human-readable name, and enforce a `max_budget_usd` ceiling.
+`claude-opus-5-5` with `high` effort is the default, following the current personal model preference. Model aliases and full model IDs such as `claude-sonnet-5-5` are accepted. Each job can select `low`, `medium`, `high`, `xhigh`, or `max` effort, set a human-readable name, and enforce a `max_budget_usd` ceiling.
 
 ## Tools
 

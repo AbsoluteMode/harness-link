@@ -37,7 +37,7 @@ schemas are reloaded.
 ## Access modes
 
 Use a model alias or a full model ID such as `claude-sonnet-5-5`. The default
-is `claude-opus-5`, matching the existing personal installation.
+is `claude-opus-5-5`, following the current personal model preference.
 
 With an absolute `workspace`, full `mode: "agent"` is the default for repository
 assistance, including implementation, investigation, and code reviews. Claude can

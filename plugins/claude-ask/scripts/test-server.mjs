@@ -216,6 +216,7 @@ async function fakeTests() {
   assert.match(listed.result.tools[0].description, /no elapsed-time/i);
   assert.match(listed.result.tools[0].description, /full autonomous coding agent/i);
   assert.match(listed.result.tools[0].description, /high effort by default/i);
+  assert.match(listed.result.tools[0].description, /claude-opus-5-5 at high effort/i);
   assert.match(
     listed.result.tools[0].description,
     /configured MCP servers, skills, and plugins/i,
@@ -233,7 +234,7 @@ async function fakeTests() {
   );
   assert.equal(
     listed.result.tools[0].inputSchema.properties.model.default,
-    "claude-opus-5",
+    "claude-opus-5-5",
   );
 
   const relativeWorkspace = await client.call("ask", {
@@ -256,7 +257,7 @@ async function fakeTests() {
   assert.equal(workspaceResult.result.content[0].text, "WORKSPACE_OK");
   assert.equal(
     workspaceResult.result.structuredContent.requested_model,
-    "claude-opus-5",
+    "claude-opus-5-5",
   );
   assert.equal(
     workspaceResult.result.structuredContent.requested_effort,
@@ -265,7 +266,7 @@ async function fakeTests() {
   assert.equal(workspaceResult.result.structuredContent.effort, "high");
   assert.equal(
     workspaceResult.result.structuredContent.resolved_model,
-    "claude-claude-opus-5-fake",
+    "claude-claude-opus-5-5-fake",
   );
   assert.equal(workspaceResult.result.structuredContent.workspace, workspaceRoot);
   assert.equal(workspaceResult.result.structuredContent.mode, "agent");

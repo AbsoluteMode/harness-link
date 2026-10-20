@@ -19,7 +19,7 @@ Describe the concrete work Claude should perform and the relevant constraints. A
 
 ## Model and effort
 
-Model aliases (`sonnet`, `opus`, `fable`, `haiku`) track Claude Code's configured targets. To honor a requested version, pass its full ID, for example `claude-sonnet-5-5` for Sonnet 5.5. Check `resolved_model` and `model_usage` in the result rather than relying on the requested name. The default remains `claude-opus-5` with `high` effort.
+Model aliases (`sonnet`, `opus`, `fable`, `haiku`) track Claude Code's configured targets. To honor a requested version, pass its full ID, for example `claude-sonnet-5-5` for Sonnet 5.5. Check `resolved_model` and `model_usage` in the result rather than relying on the requested name. The default is `claude-opus-5-5` with `high` effort.
 
 Effort supports `low`, `medium`, `high`, `xhigh`, and `max`. Use `name` to identify jobs and `max_budget_usd` when a cost ceiling is wanted.
 
